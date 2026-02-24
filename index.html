@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi Earn – Full App Design System</title>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-app-pub-7967549473246886" crossorigin="anonymous"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ... (Baki saara original CSS waisa hi hai) ... */
+:root {
+  --bg: #080B14; --bg2: #0E1220; --card: #131929; --card2: #1A2035; --card3: #202640;
+  --border: rgba(255,255,255,0.07); --gold: #F5C842; --gold2: #E5A010;
+  --orange: #FF7A00; --green: #22D97A; --green2: #00B96B; --blue: #4D9EFF;
+  --purple: #9B6EFF; --red: #FF4D6A; --cyan: #00D4FF; --text: #E8ECF8;
+  --muted: #6B7394; --muted2: #9099BB;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Baloo 2', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  padding-bottom: 70px; /* Space for Sticky Ad */
+}
+
+/* 🟢 NEW: Ad Styles */
+.sticky-ad {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #000;
+  border-top: 2px solid var(--gold);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ad-slot-inline {
+  background: rgba(255,255,255,0.03);
+  border: 1px dashed var(--muted);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+/* Rest of your styles */
+.hero { background: linear-gradient(160deg, #0A0F1E 0%, #0D1528 40%, #0A1A12 100%); padding: 56px 24px 40px; text-align: center; border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
+.hero-icon { width: 88px; height: 88px; background: linear-gradient(135deg, var(--gold), var(--orange)); border-radius: 24px; display: inline-flex; align-items: center; justify-content: center; font-size: 44px; margin-bottom: 20px; box-shadow: 0 0 0 1px rgba(245,200,66,0.3), 0 16px 48px rgba(245,200,66,0.25); position: relative; }
+.hero h1 { font-size: 44px; font-weight: 800; letter-spacing: -1.5px; background: linear-gradient(135deg, #fff 30%, var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.toc { background: var(--card); border-bottom: 1px solid var(--border); padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0; justify-content: center; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(12px); }
+.toc a { color: var(--muted2); text-decoration: none; padding: 14px 16px; font-size: 12px; font-weight: 700; border-bottom: 2px solid transparent; }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 40px 20px 60px; }
+.sec-header { display: flex; align-items: center; gap: 12px; margin: 48px 0 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.sec-num { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--gold), var(--orange)); display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #000; flex-shrink: 0; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 16px; }
+.btn { display: inline-block; padding: 10px 20px; border-radius: 12px; font-size: 13px; font-weight: 800; margin: 3px; cursor: pointer; border:none; transition: 0.3s; }
+.btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #000; }
+.btn-purple { background: linear-gradient(135deg, var(--purple), #7B4FE0); color: #fff; }
+</style>
+</head>
+<body>
+
+<div class="sticky-ad">
+    <ins class="adsbygoogle"
+         style="display:inline-block;width:320px;height:50px"
+         data-ad-client="ca-app-pub-7967549473246886"
+         data-ad-slot="5167935572"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+<div class="hero">
+  <div class="hero-icon">🪙</div>
+  <h1>Multi Earn</h1>
+  <p>Complete App Design System · Rewarded Ads Enabled</p>
+</div>
+
+<div class="toc">
+  <a href="#s3">📺 Watch</a>
+  <a href="#s4">🎡 Spin</a>
+  <a href="#s8">💸 Withdraw</a>
+</div>
+
+<div class="wrap">
+
+  <div id="s3">
+    <div class="sec-header">
+      <div class="sec-num">03</div>
+      <h2>📺 Watch & Earn (Rewarded)</h2>
+    </div>
+    <div class="card">
+      <p style="margin-bottom:15px;">Watch a full video ad to claim your reward coins.</p>
+      <button class="btn btn-gold" onclick="loadRewardedAd()" style="width:100%; padding:15px;">WATCH VIDEO AD (+10 Coins)</button>
+      
+      <div class="ad-slot-inline">
+        <small style="color:var(--muted)">Banner Ad Unit</small>
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-app-pub-7967549473246886"
+             data-ad-slot="5167935572"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+  </div>
+
+  <div id="s4">
+    <div class="sec-header">
+      <div class="sec-num">04</div>
+      <h2>🎡 Lucky Spin</h2>
+    </div>
+    <div class="card" style="text-align:center;">
+      <div style="font-size:64px; margin:20px 0;">🎡</div>
+      <button class="btn btn-purple" onclick="loadRewardedAd()" style="width:100%; padding:15px;">SPIN (Watch Ad to Unlock)</button>
+    </div>
+  </div>
+
+  </div>
+
+<script>
+function loadRewardedAd() {
+    // Ye function Rewarded ad ko call karega
+    alert("Loading Rewarded Ad... (Unit: 5167935572)");
+    
+    if (window.adsbygoogle) {
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-app-pub-7967549473246886",
+            enable_page_level_ads: true
+        });
+        
+        // Asli app mein jab ad khatam hota hai tab reward diya jata hai
+        setTimeout(() => {
+            alert("Reward Granted! 10 Coins added.");
+        }, 2000);
+    } else {
+        alert("Ad not ready yet. Please try again.");
+    }
+}
+</script>
+
+</body>
+</html>
